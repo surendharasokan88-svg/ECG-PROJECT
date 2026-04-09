@@ -1,0 +1,23 @@
+cd "C:\Users\ELCOT\Desktop\ECG PROJECT"# ECG Project .gitignore
+
+# Large data files (can be regenerated)
+data/
+processed_ecg_data.npy
+ecg_signal_100.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
